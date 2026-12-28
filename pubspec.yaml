@@ -1,5 +1,5 @@
-name: flutter_starter
-description: "Reusable Flutter starter template with BLoC, Dio, Retrofit, Freezed, GetIt, and Clean Architecture core."
+name: url_shortener_client
+description: "Flutter client for the URL Shortener API."
 publish_to: "none"
 version: 1.0.0+1
 
@@ -21,6 +21,7 @@ dependencies:
   dio: ^5.11.1
   flutter_dotenv: ^6.0.2
   flutter_secure_storage: ^11.2.0
+  url_launcher: ^6.3.2
 
 dev_dependencies:
   flutter_test:

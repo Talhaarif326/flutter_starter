@@ -1,7 +1,7 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:flutter_starter/core/errors/api_exceptions.dart';
+import 'package:url_shortener_client/core/errors/api_exceptions.dart';
 
 // Translate infrastructure errors into typed failures for repositories and BLoCs.
 class ApiExceptionHandler {

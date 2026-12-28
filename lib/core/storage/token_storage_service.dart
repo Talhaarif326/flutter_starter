@@ -1,6 +1,6 @@
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
-import 'package:flutter_starter/core/network/api_result.dart';
-import 'package:flutter_starter/core/network/api_safe_call.dart';
+import 'package:url_shortener_client/core/network/api_result.dart';
+import 'package:url_shortener_client/core/network/api_safe_call.dart';
 
 // Persist auth tokens in platform secure storage and surface errors via ApiResult.
 class TokenStorageService {

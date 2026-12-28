@@ -1,8 +1,8 @@
 import 'dart:io';
 
 import 'package:dio/dio.dart';
-import 'package:flutter_starter/core/errors/api_exception_handler.dart';
-import 'package:flutter_starter/core/errors/api_exceptions.dart';
+import 'package:url_shortener_client/core/errors/api_exception_handler.dart';
+import 'package:url_shortener_client/core/errors/api_exceptions.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

@@ -1,5 +1,5 @@
 import 'package:freezed_annotation/freezed_annotation.dart';
-import 'package:flutter_starter/core/errors/api_exceptions.dart';
+import 'package:url_shortener_client/core/errors/api_exceptions.dart';
 
 part 'api_result.freezed.dart';
 

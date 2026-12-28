@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
-import 'package:flutter_starter/core/constants/app_constants.dart';
-import 'package:flutter_starter/core/network/api_result.dart';
-import 'package:flutter_starter/core/storage/token_storage_service.dart';
+import 'package:url_shortener_client/core/constants/app_constants.dart';
+import 'package:url_shortener_client/core/network/api_result.dart';
+import 'package:url_shortener_client/core/storage/token_storage_service.dart';
 
 // Configure the shared Dio client consumed by Retrofit data sources.
 class DioClient {
@@ -15,7 +15,7 @@ class DioClient {
       BaseOptions(
         baseUrl: baseUrl ?? AppConstants.baseUrl,
         connectTimeout: const Duration(seconds: 30),
-        receiveTimeout: const Duration(seconds: 30),
+        receiveTimeout: const Duration(seconds: 75),
         headers: const {
           'Content-Type': 'application/json',
           'Accept': 'application/json',

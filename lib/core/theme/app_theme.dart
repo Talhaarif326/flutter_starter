@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_starter/core/theme/app_colors.dart';
-import 'package:flutter_starter/core/theme/app_size.dart';
+import 'package:url_shortener_client/core/theme/app_colors.dart';
+import 'package:url_shortener_client/core/theme/app_size.dart';
 
 // Centralize light and dark Material themes so MaterialApp can follow ThemeMode.system.
 class AppTheme {

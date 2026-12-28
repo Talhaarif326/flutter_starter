@@ -2,11 +2,11 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:dio/dio.dart';
-import 'package:flutter_starter/core/errors/api_exceptions.dart';
-import 'package:flutter_starter/core/network/api_result.dart';
-import 'package:flutter_starter/core/network/api_safe_call.dart';
-import 'package:flutter_starter/core/network/dio_client.dart';
-import 'package:flutter_starter/core/storage/token_storage_service.dart';
+import 'package:url_shortener_client/core/errors/api_exceptions.dart';
+import 'package:url_shortener_client/core/network/api_result.dart';
+import 'package:url_shortener_client/core/network/api_safe_call.dart';
+import 'package:url_shortener_client/core/network/dio_client.dart';
+import 'package:url_shortener_client/core/storage/token_storage_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 class _FakeTokenStorageService extends Fake implements TokenStorageService {
