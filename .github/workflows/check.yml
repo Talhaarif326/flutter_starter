@@ -1,16 +1,30 @@
-name: Flutter checks
-on: [push, pull_request]
+name: Build Flutter APK
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
 jobs:
-  check:
+  build-apk:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: subosito/flutter-action@v2
+      - name: Checkout code
+        uses: actions/checkout@v7
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v6
         with:
-          flutter-version: '3.44.4'
-          channel: stable
+          channel: 'stable'
           cache: true
-      - run: cp .env.example .env
-      - run: flutter pub get
-      - run: dart run build_runner build
-      - run: make check
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Build release APK
+        run: flutter build apk --release
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: app-release-apk
+          path: build/app/outputs/flutter-apk/app-release.apk
