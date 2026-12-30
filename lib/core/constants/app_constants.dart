@@ -5,9 +5,9 @@ class AppConstants {
   static String get baseUrl => dotenv.isInitialized
       ? dotenv.get(
           'BASE_URL',
-          fallback: 'https://url-shortener-latest-l76p.onrender.com',
+          fallback: 'https://url-shortener-latest-l76p.onrender.com/api/v1',
         )
-      : 'https://url-shortener-latest-l76p.onrender.com';
+      : 'https://url-shortener-latest-l76p.onrender.com/api/v1';
 
   static String redirectUrl(String shortCode) {
     final baseUri = Uri.parse(baseUrl);
